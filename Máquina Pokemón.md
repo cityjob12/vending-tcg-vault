@@ -31,10 +31,18 @@ Estudio de mercado y plan operativo para lanzar y escalar una red de vending esp
 
 ## Catálogo de ediciones y precios (actualizado 11-08-2026)
 
+Se actualiza solo automáticamente cada día — ver [[#Automatización diaria]].
+
 - [[Pokémon - Ediciones y Precios]]
 - [[One Piece - Ediciones y Precios]]
 - [[Dragon Ball Super - Ediciones y Precios]]
 - [[Magic - Ediciones y Precios]]
+- [[Yu-Gi-Oh! - Ediciones y Precios]]
+- [[Naruto - Ediciones y Precios]] — ojo, son dos productos distintos (Bandai aún no a la venta hasta 2027; Kayou ya disponible)
+
+## Automatización diaria
+
+Una rutina en la nube revisa cada día a las 9:00 (hora España) si hay ediciones nuevas en cualquiera de los 6 juegos de arriba y si aparece alguna máquina TCG nueva en Bizkaia, y actualiza este vault sola vía GitHub (repo `cityjob12/vending-tcg-vault`) + el plugin Obsidian Git. Solo añade algo si tiene fuente fiable — si no encuentra nada, no toca nada. Rutina: https://claude.ai/code/routines/trig_01WxSKkKW7D1pTTcrcjc6Auu
 
 ## Resumen de una línea por bloque
 
